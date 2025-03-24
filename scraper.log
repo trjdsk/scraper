@@ -1,0 +1,23 @@
+2025-03-22 01:33:19,503 - INFO - Connected to MySQL database.
+2025-03-22 01:33:20,064 - ERROR - Error scraping amazon: 503 Server Error: Service Unavailable for url: https://www.amazon.com/s?k=cpu
+2025-03-22 01:33:21,740 - ERROR - Error scraping bestbuy: 403 Client Error: Forbidden for url: https://www.bestbuy.com/site/computer-cards-components/computer-processors/abcat0507010.c?id=abcat0507010
+2025-03-22 01:33:29,387 - ERROR - Error scraping newegg: 403 Client Error: Forbidden for url: https://www.newegg.com/Processors-Desktops/SubCategory/ID-343
+2025-03-22 01:33:29,389 - INFO - Database connection closed.
+2025-03-22 01:36:15,217 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-22 01:36:15,217 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-22 01:36:15,218 - INFO -  * Restarting with stat
+2025-03-22 01:36:15,573 - WARNING -  * Debugger is active!
+2025-03-22 01:36:15,585 - INFO -  * Debugger PIN: 132-856-593
+2025-03-22 09:45:42,419 - INFO - Connected to MySQL database.
+2025-03-22 21:46:55,433 - INFO - Connected to MySQL database.
+2025-03-23 17:51:19,055 - INFO - Connected to MySQL database.
+2025-03-23 17:53:44,844 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-03-23 17:53:44,844 - INFO - [33mPress CTRL+C to quit[0m
+2025-03-23 17:53:44,846 - INFO -  * Restarting with stat
+2025-03-23 17:53:45,128 - WARNING -  * Debugger is active!
+2025-03-23 17:53:45,142 - INFO -  * Debugger PIN: 844-156-696
+2025-03-23 17:54:45,260 - INFO - Connected to MySQL database.
+2025-03-23 17:56:19,114 - INFO - Connected to MySQL database.
+2025-03-23 18:00:41,201 - INFO - Connected to MySQL database.
