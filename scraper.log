@@ -21,3 +21,14 @@
 2025-03-23 17:54:45,260 - INFO - Connected to MySQL database.
 2025-03-23 17:56:19,114 - INFO - Connected to MySQL database.
 2025-03-23 18:00:41,201 - INFO - Connected to MySQL database.
+2025-08-21 03:05:02,537 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.30.0.2:5000
+2025-08-21 03:05:02,537 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-21 03:05:02,537 - INFO -  * Restarting with stat
+2025-08-21 03:05:02,694 - WARNING -  * Debugger is active!
+2025-08-21 03:05:02,694 - INFO -  * Debugger PIN: 114-489-596
+2025-08-21 03:05:21,952 - INFO - 127.0.0.1 - - [21/Aug/2025 03:05:21] "GET /api/status HTTP/1.1" 200 -
+2025-08-21 03:05:24,660 - ERROR - Error connecting to MySQL: (2003, "Can't connect to MySQL server on 'localhost' ([Errno 111] Connection refused)")
+2025-08-21 03:05:24,664 - INFO - 127.0.0.1 - - [21/Aug/2025 03:05:24] "GET / HTTP/1.1" 200 -
